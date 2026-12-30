@@ -1,6 +1,6 @@
 # 型番索引
 
-[全型番とロジック番号](https://github.com/radiann-kswg/TeslaMHSeriesCollection/blob/main/usage/index.md) · [MH54ALS / MH74ALS の14型番](../patterns/README.md)
+[全型番とロジック番号](https://github.com/radiann-kswg/TeslaMHSeriesCollection/blob/main/usage/index.md) · [MH54ALS / MH74ALS の14型番](../patterns/README.md) · [ALS の出力段](../families/ttl_als/README.md)
 
 ## MH102
 
